@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# ML Models and Data
+models/*.pkl
+*.h5
+*.joblib
+*.model
+data/*.csv
+data/*.json
+data/*.parquet
+
+# Logs
+*.log
+logs/
+*.out
+nohup.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+.DS_Store
+
+# Kafka/Streaming
+*.offset
+kafka-logs/
+redpanda/
+
+# Credentials and Secrets
+.env
+*.key
+*.pem
+*.crt
+secrets/
+credentials/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Documentation builds
+docs/_build/
+site/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*~
+.cache/
+
+# Prometheus/Metrics
+prometheus_data/
+grafana_data/
+
+# Docker volumes
+volumes/
+
+# OS Files
+Thumbs.db
+.DS_Store

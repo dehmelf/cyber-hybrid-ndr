@@ -1,0 +1,14 @@
+blend:
+  weights:
+    supervised: 0.6
+    net: 0.25
+    log: 0.15
+  center: 0.6
+thresholds:
+  block: 0.90
+  alert: 0.75
+  review_if_high_anom: 0.90
+guardrails:
+  dns_cap_pct: 0.95
+  new_domain_block: true
+  host_isolation_allowlist: []

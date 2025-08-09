@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+confluent-kafka
+pydantic
+orjson
+numpy
+pandas
+scikit-learn
+networkx
+pyyaml
+python-dotenv
